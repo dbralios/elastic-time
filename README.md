@@ -1,6 +1,6 @@
 # Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding
 
-This repository contains the source code for [Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding](https://arxiv.org/abs/2606.27320) (Interspeech 2026).
+This repository contains the source code for [Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding](https://www.isca-archive.org/interspeech_2026/bralios26_interspeech.html) (Interspeech 2026).
 
 The release covers the following methods reported in the paper:
 
@@ -8,6 +8,12 @@ The release covers the following methods reported in the paper:
 - Conv-Downsample
 - H-Net
 - CodecSlime
+
+## Inference
+
+See the [inference guide](hf/README.md) to evaluate ET-greedy or ET-dp on a file or dataset. 
+Inference scripts are standalone and run independently of the training environment. 
+See the examples inside `hf/` and download the [checkpoints from Hugging Face](https://huggingface.co/dbralios/elastic-time/tree/main).
 
 ## Environment
 
@@ -198,6 +204,16 @@ The configs in `recipes/configs/rebottleneck/raw_audio/` run the same model fami
 If you use this code, please cite:
 
 ```bibtex
+@inproceedings{bralios26_interspeech,
+  title     = {{Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding}},
+  author    = {Dimitrios Bralios and Paris Smaragdis and Minje Kim},
+  year      = {2026},
+  booktitle = {{Interspeech 2026}},
+  pages     = {4167--4172},
+  doi       = {10.21437/Interspeech.2026-3031},
+  issn      = {2958-1796},
+}
+
 @article{bralios2026elastictime,
   title={Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding},
   author={Bralios, Dimitrios and Smaragdis, Paris and Kim, Minje},

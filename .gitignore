@@ -50,3 +50,7 @@ tmp/
 *.pt
 *.npy
 *.zip
+
+# Local Hugging Face weights and download cache
+/hf/*.safetensors
+/hf/.cache/
