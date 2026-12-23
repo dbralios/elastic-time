@@ -1,5 +1,7 @@
 # Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding
 
+[![GitHub](https://img.shields.io/badge/GitHub-Code-181717?logo=github)](https://github.com/dbralios/elastic-time) [![arXiv](https://img.shields.io/badge/arXiv-2606.27320-b31b1b.svg)](https://arxiv.org/abs/2606.27320) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-FFD21E)](https://huggingface.co/dbralios/elastic-time) [![DOI](https://img.shields.io/badge/Interspeech%202026-10.21437%2FInterspeech.2026--3031-0077B5)](https://doi.org/10.21437/Interspeech.2026-3031)
+
 This repository contains the source code for [Elastic Time: Dynamic Frame Rate Bottlenecks for Neural Audio Coding](https://www.isca-archive.org/interspeech_2026/bralios26_interspeech.html) (Interspeech 2026).
 
 The release covers the following methods reported in the paper:
